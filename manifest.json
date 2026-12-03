@@ -1,11 +1,14 @@
 {
   "version": 1,
+  "retired": [
+    "case_031"
+  ],
   "cases": [
     {
-      "caseId": "case_031",
-      "title": "عقد اللؤلؤ المفقود",
-      "caseJson": "case_031/case_031.json",
-      "poster": "case_031/poster_031.png"
+      "caseId": "case_032",
+      "title": "جريمة في العربة السابعة",
+      "caseJson": "case_032/case_032.json",
+      "revision": 1
     }
   ]
 }
